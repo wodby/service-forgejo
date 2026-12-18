@@ -8,14 +8,14 @@ scalable: false
 
 options:
 - version: '17'
-  tag: '17.0.3-rootless'
-  digest: sha256:e35dcbe7539384afe5e90c42bb2a59c03763cfd971c0e4c46691638fc9415bcd
+  tag: '17.0.4-rootless'
+  digest: sha256:c983feb402213102f5e07dc75df515722ec6f43dc4bef2416cee34d49a699cf7
   default: true
   eol: '2027-01-28T00:00:00+00:00'
 # Long-term support release.
 - version: '15'
-  tag: '15.0.13-rootless'
-  digest: sha256:cbc61d715e12a8306ec1d97f9a518ac030a620abceef8f1f41c035f7444cfa15
+  tag: '15.0.14-rootless'
+  digest: sha256:76676e68161612c8e55fea0e85a6e7977ffd8896b997702e48b523f7a0eb4c51
   eol: '2027-07-15T00:00:00+00:00'
 
 labels:
